@@ -1,39 +1,22 @@
-## Hi there 👋
+## Hi, I'm Steven 👋
 
-I'm Steven, a graduating IT student and aspiring AI Engineer 
-with an interest in full-stack development.
+Graduating IT student and aspiring AI Engineer with a background in full-stack development. I primarily work with JavaScript and TypeScript to build mobile applications, backend services, and AI-powered solutions.
 
-JavaScript is my primary programming language. I'm currently 
-expanding my knowledge in backend development, AI integration, 
-and software engineering practices through hands-on projects.
+Open to internship opportunities in Software Development and AI Engineering.
 
 ## Tech Stack
 
 - **Languages:** JavaScript, TypeScript, SQL
 - **Frontend & Mobile:** React, React Native, Expo, HTML, CSS
-- **Backend:** Node.js
-- **Database:** PostgreSQL, Supabase
-- **Testing & Validation:** Vitest, Zod
-- **DevOps & CI/CD:** Docker, GitHub Actions
-- **Version Control:** Git, GitHub
-- **AI-Assisted Development:** OpenAI Codex, ChatGPT
+- **Backend & Database:** Node.js, PostgreSQL, Supabase
+- **Testing & DevOps:** Vitest, Zod, Docker, GitHub Actions
+- **Tools:** Git, GitHub, OpenAI Codex, ChatGPT
 
-## Current Focus
+## Featured Projects
 
-- Building AI-powered applications and integrating LLMs
-- Developing reliable backend services and APIs
-- Improving software architecture and maintainability
-- Strengthening problem-solving and algorithmic skills
-- Applying automated testing and CI/CD practices
+- **DisasterLink** — A mobile application connecting residents and local authorities for disaster reporting and response coordination.
+- **LLM Triage Service** — An AI-powered backend service that classifies disaster reports and assesses incident severity.
 
-## Currently Building
+## Engineering Focus
 
-- **DisasterLink** — A mobile application for disaster reporting 
-  and emergency response coordination.
-- **LLM Triage Service** — An AI-powered service for classifying 
-  and assessing disaster reports.
-
-## Opportunities
-
-I'm currently open to internship opportunities in software 
-development, backend development, and AI engineering.
+AI Integration · Backend Development · System Design · Software Quality
