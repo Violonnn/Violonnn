@@ -14,7 +14,7 @@ I primarily work with JavaScript and TypeScript, with a growing focus on backend
 
 ## Projects
 
-- **DisasterLink** — A mobile application for disaster reporting and emergency response coordination. IN PROGRESS
-- **LLM Triage Service** — An ongoing project exploring AI-powered incident classification and severity assessment. IN PROGRESS
+- **DisasterLink** — A mobile application for disaster reporting and emergency response coordination. [IN PROGRESS](https://github.com/Violonnn/mobile)
+- **LLM Triage Service** — An ongoing project exploring AI-powered incident classification and severity assessment. [IN PROGRESS](https://github.com/Violonnn/triage-service)
 
 Open to internship opportunities in Software Development and AI Engineering.
