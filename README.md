@@ -1,7 +1,8 @@
 <img width="1700" height="460" alt="github-header-banner" src="https://github.com/user-attachments/assets/a46ae757-90db-4ffb-80b9-55e0fadf010f" />
 
+## About Me
 
-I'm a graduating IT student and aspiring AI Engineer with hands-on experience in full-stack development.
+I'm a graduating IT student and learning AI Engineering with hands-on experience in full-stack development.
 
 I primarily work with JavaScript and TypeScript, with a growing focus on backend systems and AI integration.
 
