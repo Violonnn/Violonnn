@@ -1,5 +1,4 @@
-<img width="1700" height="460" alt="github-header-banner" src="https://github.com/user-attachments/assets/ab374508-7580-4486-b5bd-6e53ea75497c" />
-## Hi, I'm Steven 👋
+<img width="1700" height="460" alt="github-header-banner" src="https://github.com/user-attachments/assets/a46ae757-90db-4ffb-80b9-55e0fadf010f" />
 
 I'm a graduating IT student and aspiring AI Engineer with hands-on experience in full-stack development.
 
